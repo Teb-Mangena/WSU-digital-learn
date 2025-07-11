@@ -75,7 +75,9 @@ const PostQuizz = () => {
   };
 
   return (
-    <div className="quiz-form">
+    <div className="quiz-form" style={{
+      marginTop: 100
+    }}>
       <h2>Create New Quiz</h2>
       <form onSubmit={giveQuizz}>
         {/* Question Input */}
