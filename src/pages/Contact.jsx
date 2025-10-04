@@ -48,7 +48,7 @@ const Contact = () => {
         />
           </div>
           <div className="discription-section">
-            <p>Mrs sithandiwe twetwa-dube (Lecturer)</p>
+            <p>Mrs Sithandiwe Twetwa-Dube (Lecturer)</p>
             <p>Department of Business and Application Development (ICT in App Dev) </p>
             <p>Email : <a href="mailto:stwetwa@wsu.ac.za">stwetwa@wsu.ac.za</a></p>
             <p>Contact : <a href="tel:+27437085296">043 708 5296</a></p>
@@ -84,7 +84,7 @@ const Contact = () => {
           <div className="discription-section">
             <p>Bavuma Kamva (Student)</p>
             <p>Department of Business and Application Development (ICT in App Dev) </p>
-            <p>Email : <a href="mailto:">Bavuma Kamva</a></p>
+            <p>Email : <a href="mailto:kamvelihlebavuma40@gmail.com">kamvelihlebavuma40@gmail.com</a></p>
             <p>Contact : <a href="tel:+2771722 5308">071 722 5308</a></p>
           </div>
         </div>
