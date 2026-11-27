@@ -2,41 +2,41 @@ import { useState } from "react"
 import { useAuthContext } from "./useAuthContext";
 
 export const useDemoLogin = () => {
-  const [error,setError] = useState(null);
-  const [isLoading,setIsLoading] = useState(null);
-  const {dispatch} = useAuthContext();
+  const [error, setError] = useState(null);
+  const [isLoading, setIsLoading] = useState(null);
+  const { dispatch } = useAuthContext();
 
   const login = async () => {
     setIsLoading(true);
     setError(null);
 
-    const email = "tebatsomangena8@gmail.com";
-    const password = "@ManT237";
+    const em = "tebatsomangena8@gmail.com";
+    const ps = "@ManT237";
 
-    const response = await fetch('https://wsu-dl-server.onrender.com/api/users/login',{
-      method:'POST',
-      headers:{
-        'Content-Type':'application/json'
+    const response = await fetch('https://wsu-dl-server.onrender.com/api/users/login', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
       },
-      body: JSON.stringify({email,password})
+      body: JSON.stringify({ em, ps })
     });
 
     const json = await response.json();
 
-    if(!response.ok){
+    if (!response.ok) {
       setIsLoading(false);
       setError(json.error);
     }
-    if(response.ok){
+    if (response.ok) {
       // save user to the localstorage
-      localStorage.setItem('user',JSON.stringify(json));
+      localStorage.setItem('user', JSON.stringify(json));
 
       // update auth context
-      dispatch({type:'LOGIN',payload:json})
+      dispatch({ type: 'LOGIN', payload: json })
 
       setIsLoading(false);
     }
   }
 
-  return {login,error,isLoading}
+  return { login, error, isLoading }
 }
