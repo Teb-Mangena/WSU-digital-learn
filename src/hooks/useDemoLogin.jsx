@@ -10,15 +10,16 @@ export const useDemoLogin = () => {
     setIsLoading(true);
     setError(null);
 
-    const em = "tebatsomangena8@gmail.com";
-    const ps = "@ManT237";
+    // JUST DEMO NO REAL ACCOUNTS
+    const email = "tebatsomangena8@gmail.com";
+    const password = "@ManT237";
 
     const response = await fetch('https://wsu-dl-server.onrender.com/api/users/login', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'
       },
-      body: JSON.stringify({ em, ps })
+      body: JSON.stringify({ email, password })
     });
 
     const json = await response.json();
