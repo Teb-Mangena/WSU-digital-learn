@@ -135,7 +135,7 @@ const Login = () => {
               }}
               disabled={isLoading || demoLoading}
             >
-              {demoLoading ? "Loading Demo..." : "Try Demo Learner Account"}
+              {demoLoading ? "Loading Demo..." : "Try Demo Account"}
             </button>
           </div>
 
